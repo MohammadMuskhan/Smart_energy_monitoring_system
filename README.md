@@ -359,9 +359,4 @@ The application provides an interactive dashboard to visualize important electri
 ## Project Goal
 The main goal of this project is to provide an intelligent and user-friendly energy monitoring solution that helps users understand electricity consumption, identify unnecessary energy usage, and make better decisions about energy efficiency.
 
-c32bdb18a22f50251e64063436cdb4b0e37284d7
-- Historical charts
-- Alerts
-- Forecasting
-
-The ESP32 firmware is included for hardware integration, while demo mode allows the software side of the project to be tested independently.
+| | | | | | |c32bdb18a22f50251e64063436cdb4b0e37284d7
