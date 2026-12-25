@@ -10,7 +10,7 @@ A built-in demo mode makes it possible to run and test the project without physi
 
 Live Website Link
 
-https://ai.studio/apps/31d095ac-b0bb-4902-8eb3-d980fc25c8fe
+https://gridpulse-energy.ai.studio/
 
 ## Features
 
